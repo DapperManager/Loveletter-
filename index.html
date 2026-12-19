@@ -133,6 +133,9 @@
     transition-delay: .5s;
   }
   .paper p { margin: 0 0 calc(var(--w) * .07); }
+  .paper .to { margin-bottom: calc(var(--w) * .04); }               /* "My dearest," → body */
+  .paper p:nth-of-type(2) { margin-bottom: calc(var(--w) * .4); }  /* body → "Thank you…" */
+  .paper p:nth-of-type(3) { margin-bottom: calc(var(--w) * .4); }  /* "Thank you…" → "Always yours" */
   .paper .to { font-weight: 600; }
   .paper .sign { margin-bottom: 0; text-align: right; }
 
